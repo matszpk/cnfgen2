@@ -70,10 +70,10 @@ fn write_diophantine_equation() -> Result<(), CNFError> {
 
 Sample usage (older):
 
-```
-use cnfgen::boolexpr::*;
-use cnfgen::intexpr::*;
-use cnfgen::writer::{CNFError, CNFWriter};
+```rust
+use cnfgen2::boolexpr::*;
+use cnfgen2::intexpr::*;
+use cnfgen2::writer::{CNFError, CNFWriter};
 use std::io;
 
 fn write_diophantine_equation() -> Result<(), CNFError> {
