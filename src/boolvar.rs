@@ -9,7 +9,7 @@
 //!
 //! Simple example:
 //!
-//! ```
+//! ```rust
 //! use cnfgen2::boolvar::*;
 //! use cnfgen2::writer::{CNFError, CNFWriter};
 //! use std::io;

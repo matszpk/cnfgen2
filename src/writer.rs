@@ -20,7 +20,7 @@
 //!
 //! The sample usage is simple:
 //!
-//! ```
+//! ```rust
 //! use cnfgen2::writer::{CNFError, CNFWriter};
 //! fn simple_writer() -> Result<(), CNFError> {
 //!     use std::io;

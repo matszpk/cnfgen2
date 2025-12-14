@@ -39,7 +39,7 @@
 //! into an expression node (IntExprNode).
 //!
 //! The simple example of usage:
-//! ```
+//! ```rust
 //! use cnfgen2::boolexpr::*;
 //! use cnfgen2::intexpr::*;
 //! use cnfgen2::writer::{CNFError, CNFWriter};

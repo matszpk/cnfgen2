@@ -29,7 +29,7 @@
 //! If conversion fails then program panicked.
 //!
 //! The simple example of usage:
-//! ```
+//! ```rust
 //! use cnfgen2::boolvar::*;
 //! use cnfgen2::intvar::*;
 //! use cnfgen2::writer::{CNFError, CNFWriter};

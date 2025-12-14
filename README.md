@@ -40,7 +40,7 @@ method `write` from an expression object. The `writer` module can be used to wri
 
 Sample usage:
 
-```
+```rust
 use cnfgen2::boolvar::*;
 use cnfgen2::intvar::*;
 use cnfgen2::writer::{CNFError, CNFWriter};

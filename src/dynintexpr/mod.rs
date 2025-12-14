@@ -22,7 +22,7 @@
 //! `TryIntConstantN` trait that provides method to that conversion.
 //!
 //! The simple example of usage:
-//! ```
+//! ```rust
 //! use cnfgen2::boolexpr::*;
 //! use cnfgen2::dynintexpr::*;
 //! use cnfgen2::writer::{CNFError, CNFWriter};

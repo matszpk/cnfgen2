@@ -6,7 +6,7 @@
 //! This module contains traits and main structure to operate on boolean expressions:
 //! `BoolExprNode`. The same `BoolExprNode` can be used in following way:
 //!
-//! ```
+//! ```rust
 //! use cnfgen2::boolexpr::*;
 //! use cnfgen2::writer::{CNFError, CNFWriter};
 //! use std::io;
